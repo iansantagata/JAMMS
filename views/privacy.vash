@@ -1,0 +1,68 @@
+@html.extend('layout', function(model) {
+  @html.block('content', function(model) {
+    <h2 class="mb-3">Privacy Policy</h2>
+
+    <p>Your trust and privacy matter to us. Below is a plain-language summary of how JAMMS handles your data.</p>
+
+    <div class="text-left mb-5">
+      <div class="card mb-3">
+        <div class="card-header">
+          <h3 class="h5 mb-0">No Data Storage or Tracking</h3>
+        </div>
+        <div class="card-body">
+          <p class="mb-0">
+            JAMMS does not maintain a database and does not store, sell, or share your Spotify profile, playlists, saved tracks, or listening history on our servers. Your data is never retained or used beyond the immediate session actions you request.
+          </p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-header">
+          <h3 class="h5 mb-0">Spotify Login and App Actions</h3>
+        </div>
+        <div class="card-body">
+          <p class="mb-0">
+            When you log in with Spotify, JAMMS uses Spotify OAuth authorization strictly to authenticate your session and perform the actions you initiate in the app—such as viewing your playlists, saved library, and top artists or tracks, and creating, deleting, or restoring playlists on your behalf.
+          </p>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-header">
+          <h3 class="h5 mb-0">Browser Cookies</h3>
+        </div>
+        <div class="card-body">
+          <p>
+            JAMMS uses signed, HTTP-only browser cookies strictly to keep your Spotify login session working and to protect the contact form from automated abuse:
+          </p>
+          <ul class="mb-0">
+            <li><strong>Spotify Authentication Cookies:</strong> Temporary login state verification and Spotify OAuth access/refresh tokens used only to send your requested actions to Spotify. Logging out clears your Spotify authentication cookies.</li>
+            <li><strong>Contact Form Timestamp Cookie:</strong> A session cookie set on the <a href="/help">help page</a> solely to help prevent automated spam submissions.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card mb-3">
+        <div class="card-header">
+          <h3 class="h5 mb-0">Contact Form</h3>
+        </div>
+        <div class="card-body">
+          <p class="mb-0">
+            If you choose to submit the contact form on our <a href="/help">help page</a>, the name, email address, subject, and message you enter are sent via email to <strong>admin@@jamms.app</strong> (along with a confirmation receipt to your email address) solely to respond to your inquiry.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3 class="h5 mb-0">Verify for Yourself (Open Source)</h3>
+        </div>
+        <div class="card-body">
+          <p class="mb-0">
+            You do not have to take our word for it—JAMMS is completely open source. You can inspect the full source code in our <a href="https://github.com/iansantagata/jamms">GitHub repository</a> to verify exactly how your data is handled.
+          </p>
+        </div>
+      </div>
+    </div>
+  })
+})
