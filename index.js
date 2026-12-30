@@ -29,6 +29,7 @@ const playlist = require(path.join(requestModulesPath, "playlist.js"));
 const smartPlaylist = require(path.join(requestModulesPath, "smartPlaylist.js"));
 const help = require(path.join(requestModulesPath, "help.js"));
 const faq = require(path.join(requestModulesPath, "faq.js"));
+const privacy = require(path.join(requestModulesPath, "privacy.js"));
 
 // Utility Modules
 const utilityModulesPath = path.join(customModulePath, "utilityModules");
@@ -103,6 +104,9 @@ app.post("/sendEmail", help.sendContactEmail);
 
 // FAQ Logic
 app.get("/faq", faq.getFrequentlyAskedQuestionsPage);
+
+// Privacy Policy Logic
+app.get("/privacy", privacy.getPrivacyPolicyPage);
 
 // Playlist Logic
 app.get("/playlist", playlist.getPlaylistPage);

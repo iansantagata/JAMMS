@@ -9,5 +9,6 @@
     </div>
 
     <p>Not sure what this is?  Check out our <a href="/faq">FAQ</a>!</p>
+    <p>Curious how your data is handled?  Read our <a href="/privacy">Privacy Policy</a>!</p>
   })
 })

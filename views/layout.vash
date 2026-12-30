@@ -109,6 +109,15 @@
               <span>Contact</span>
             </a>
           </li>
+          <span class="navbar-text">
+            <i class="bi bi-dot"></i>
+          </span>
+          <li class="nav-item">
+            <a class="nav-link" href="/privacy">
+              <i class="bi bi-shield-lock-fill"></i>
+              <span>Privacy</span>
+            </a>
+          </li>
         </ul>
         <span class="navbar-text">
           <i class="bi bi-music-note-beamed"></i>
